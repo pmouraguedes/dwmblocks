@@ -34,6 +34,9 @@ static const Block blocks[] = {
 
     {"", "~/software/dwmblocks/scripts/usmarket.sh", 60, 0},
 
+    // signal 12: whatsapp.nvim refreshes it with pkill -RTMIN+12 dwmblocks
+    {"", "~/software/dwmblocks/scripts/whatsapp.sh", 60, 12},
+
     {"", "date '+%F %T'", 1, 0},
 };
 
